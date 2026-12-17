@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { formatCurrency } from '@/lib/currency';
 
 interface PrizeBreakdown {
   first: number;
@@ -52,14 +53,6 @@ export function calculatePrizeBreakdown(
   first += remainder;
 
   return { first, second, third, platformFee };
-}
-
-/**
- * Format amount in cents/smallest units to display string
- */
-function formatCurrency(amountInCents: number, symbol: string, decimals = 2): string {
-  const amountInDollars = amountInCents / Math.pow(10, decimals);
-  return `${symbol}${amountInDollars.toFixed(decimals)}`;
 }
 
 /**

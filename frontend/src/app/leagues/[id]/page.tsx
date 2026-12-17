@@ -361,7 +361,7 @@ export default function LeagueDetailPage({
           className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-emerald-400 font-semibold transition-colors"
         >
           <IconChevronLeft className="w-4 h-4" />
-          <span>Back to All Leagues</span>
+          <span>Back to Leagues</span>
         </Link>
       </div>
 
